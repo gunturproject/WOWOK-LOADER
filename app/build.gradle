@@ -1,0 +1,31 @@
+apply plugin: 'com.android.application'
+
+android {
+    compileSdk 34
+    archivesBaseName = "WOWOK LOADER"
+
+    defaultConfig {
+        applicationId "com.example.wowokloader"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        resValue "string", "app_name", "WOWOK LOADER"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+
+    dependencies {
+        implementation 'androidx.appcompat:appcompat:1.6.1'
+        implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    }
+}
